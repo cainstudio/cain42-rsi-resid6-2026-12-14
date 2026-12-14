@@ -1,0 +1,9077 @@
+{
+ "schema": "cain42.resid6.raw.v1",
+ "rows": [
+  {
+   "seed": 9,
+   "static": {
+    "seed": 9,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14519.470588235294,
+    "efficiency": 0.7367854117647058,
+    "rows": [
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 995
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 992
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 54066
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 152
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 49330
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34001
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27093
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 41792
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26349
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34604
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 955
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 52672
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 53178
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1083
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1006
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52124
+     },
+     {
+      "seed": 9,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 9,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 9,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 9,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25994
+     },
+     {
+      "seed": 9,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33573
+     },
+     {
+      "seed": 9,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 956
+     },
+     {
+      "seed": 9,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1005
+     },
+     {
+      "seed": 9,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 9,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 79027.26470588235,
+    "efficiency": 0.30895835294117646,
+    "rows": [
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 995
+     },
+     {
+      "seed": 9,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 992
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1629614
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 152
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 658670
+     },
+     {
+      "seed": 9,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34001
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27093
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 41792
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26349
+     },
+     {
+      "seed": 9,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34604
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 955
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 57723
+     },
+     {
+      "seed": 9,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54841
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1083
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1006
+     },
+     {
+      "seed": 9,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 53787
+     },
+     {
+      "seed": 9,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 9,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 9,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 9,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25994
+     },
+     {
+      "seed": 9,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33573
+     },
+     {
+      "seed": 9,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 956
+     },
+     {
+      "seed": 9,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1005
+     },
+     {
+      "seed": 9,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 10,
+   "static": {
+    "seed": 10,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14058.529411764706,
+    "efficiency": 0.7404729411764706,
+    "rows": [
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 927
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1040
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 43842
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 51404
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33205
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25734
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 40017
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25724
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33683
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1050
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50672
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52462
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1125
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1018
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 53340
+     },
+     {
+      "seed": 10,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 10,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 10,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 10,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26329
+     },
+     {
+      "seed": 10,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32541
+     },
+     {
+      "seed": 10,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1034
+     },
+     {
+      "seed": 10,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 955
+     },
+     {
+      "seed": 10,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 10,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 94922.14705882352,
+    "efficiency": 0.18179929411764706,
+    "rows": [
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 927
+     },
+     {
+      "seed": 10,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1040
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1512974
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 1326688
+     },
+     {
+      "seed": 10,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33205
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25734
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 40017
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25724
+     },
+     {
+      "seed": 10,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33683
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1050
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 52287
+     },
+     {
+      "seed": 10,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54131
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1125
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1018
+     },
+     {
+      "seed": 10,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 55003
+     },
+     {
+      "seed": 10,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 10,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 10,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 10,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26329
+     },
+     {
+      "seed": 10,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32541
+     },
+     {
+      "seed": 10,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1034
+     },
+     {
+      "seed": 10,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 955
+     },
+     {
+      "seed": 10,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 11,
+   "static": {
+    "seed": 11,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14866.411764705883,
+    "efficiency": 0.7340098823529412,
+    "rows": [
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1046
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1109
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 143
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 47689
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 150
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 69300
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32113
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26400
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 46268
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 27115
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 35223
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 859
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50792
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52310
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1063
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1061
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 50978
+     },
+     {
+      "seed": 11,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 11,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 11,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 11,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26494
+     },
+     {
+      "seed": 11,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31771
+     },
+     {
+      "seed": 11,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 981
+     },
+     {
+      "seed": 11,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 997
+     },
+     {
+      "seed": 11,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 11,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 95538.76470588235,
+    "efficiency": 0.17686635294117636,
+    "rows": [
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1046
+     },
+     {
+      "seed": 11,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1109
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 143
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1413361
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 150
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 1441481
+     },
+     {
+      "seed": 11,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32113
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26400
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 46268
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 27115
+     },
+     {
+      "seed": 11,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 35223
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 859
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 52407
+     },
+     {
+      "seed": 11,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54039
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1063
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1061
+     },
+     {
+      "seed": 11,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 52641
+     },
+     {
+      "seed": 11,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 11,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 11,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 11,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26494
+     },
+     {
+      "seed": 11,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31771
+     },
+     {
+      "seed": 11,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 981
+     },
+     {
+      "seed": 11,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 997
+     },
+     {
+      "seed": 11,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     }
+    ]
+   }
+  },
+  {
+   "seed": 12,
+   "static": {
+    "seed": 12,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 13959.20588235294,
+    "efficiency": 0.7412675294117647,
+    "rows": [
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 122
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1016
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1003
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 43426
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 47581
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33681
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27098
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 35059
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26953
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33349
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1208
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 49604
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 53834
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1095
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 972
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 56718
+     },
+     {
+      "seed": 12,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 12,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 12,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 12,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25666
+     },
+     {
+      "seed": 12,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32421
+     },
+     {
+      "seed": 12,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1027
+     },
+     {
+      "seed": 12,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1022
+     },
+     {
+      "seed": 12,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 12,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 58161.029411764706,
+    "efficiency": 0.4758882352941176,
+    "rows": [
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 122
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1016
+     },
+     {
+      "seed": 12,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1003
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1200700
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 385110
+     },
+     {
+      "seed": 12,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33681
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27098
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 35059
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26953
+     },
+     {
+      "seed": 12,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33349
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1208
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 54337
+     },
+     {
+      "seed": 12,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 55497
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1095
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 972
+     },
+     {
+      "seed": 12,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 58381
+     },
+     {
+      "seed": 12,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 12,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 12,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 12,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25666
+     },
+     {
+      "seed": 12,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32421
+     },
+     {
+      "seed": 12,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1027
+     },
+     {
+      "seed": 12,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1022
+     },
+     {
+      "seed": 12,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 13,
+   "static": {
+    "seed": 13,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14362.588235294117,
+    "efficiency": 0.7380404705882353,
+    "rows": [
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 119
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 948
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1137
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 46603
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 61022
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 143
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32739
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27365
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36232
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25903
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32687
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1056
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 51686
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 51916
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 984
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1115
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52880
+     },
+     {
+      "seed": 13,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 13,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 13,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 13,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25955
+     },
+     {
+      "seed": 13,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 34198
+     },
+     {
+      "seed": 13,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1047
+     },
+     {
+      "seed": 13,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 971
+     },
+     {
+      "seed": 13,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 13,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 44427.91176470588,
+    "efficiency": 0.5857531764705882,
+    "rows": [
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 119
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 948
+     },
+     {
+      "seed": 13,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1137
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 525397
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 584920
+     },
+     {
+      "seed": 13,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 143
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32739
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27365
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36232
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25903
+     },
+     {
+      "seed": 13,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32687
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1056
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 67889
+     },
+     {
+      "seed": 13,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 53579
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 984
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1115
+     },
+     {
+      "seed": 13,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54543
+     },
+     {
+      "seed": 13,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 13,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 13,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 13,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25955
+     },
+     {
+      "seed": 13,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 34198
+     },
+     {
+      "seed": 13,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1047
+     },
+     {
+      "seed": 13,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 971
+     },
+     {
+      "seed": 13,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 14,
+   "static": {
+    "seed": 14,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14025.411764705883,
+    "efficiency": 0.7407378823529411,
+    "rows": [
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 990
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1033
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 142
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 46752
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 155
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 51822
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31584
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27852
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36965
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26083
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34453
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1145
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50042
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 51240
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1167
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1072
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 50966
+     },
+     {
+      "seed": 14,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 14,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 14,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 14,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26508
+     },
+     {
+      "seed": 14,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33342
+     },
+     {
+      "seed": 14,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 996
+     },
+     {
+      "seed": 14,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 958
+     },
+     {
+      "seed": 14,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 14,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 60372.617647058825,
+    "efficiency": 0.45819552941176467,
+    "rows": [
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 990
+     },
+     {
+      "seed": 14,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1033
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 142
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1477456
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 155
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 191982
+     },
+     {
+      "seed": 14,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31584
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27852
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36965
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26083
+     },
+     {
+      "seed": 14,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34453
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1145
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 51657
+     },
+     {
+      "seed": 14,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 52903
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1167
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1072
+     },
+     {
+      "seed": 14,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 52629
+     },
+     {
+      "seed": 14,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 14,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 14,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 14,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26508
+     },
+     {
+      "seed": 14,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33342
+     },
+     {
+      "seed": 14,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 996
+     },
+     {
+      "seed": 14,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 958
+     },
+     {
+      "seed": 14,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 15,
+   "static": {
+    "seed": 15,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14348.264705882353,
+    "efficiency": 0.7381550588235294,
+    "rows": [
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 923
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 973
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 44738
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 152
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 53367
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33153
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27412
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 41460
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26907
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 36075
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1070
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50714
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52436
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1092
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 953
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 49726
+     },
+     {
+      "seed": 15,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 15,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 15,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 15,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 27244
+     },
+     {
+      "seed": 15,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 35710
+     },
+     {
+      "seed": 15,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 983
+     },
+     {
+      "seed": 15,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 999
+     },
+     {
+      "seed": 15,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 15,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 76375.82352941176,
+    "efficiency": 0.3301698823529412,
+    "rows": [
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 923
+     },
+     {
+      "seed": 15,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 973
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1624720
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 152
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 570033
+     },
+     {
+      "seed": 15,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33153
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 27412
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 41460
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26907
+     },
+     {
+      "seed": 15,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 36075
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1070
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 59611
+     },
+     {
+      "seed": 15,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54165
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1092
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 953
+     },
+     {
+      "seed": 15,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 51389
+     },
+     {
+      "seed": 15,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 15,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 15,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 15,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 27244
+     },
+     {
+      "seed": 15,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 35710
+     },
+     {
+      "seed": 15,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 983
+     },
+     {
+      "seed": 15,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 999
+     },
+     {
+      "seed": 15,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     }
+    ]
+   }
+  },
+  {
+   "seed": 16,
+   "static": {
+    "seed": 16,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 13856.382352941177,
+    "efficiency": 0.7420901176470588,
+    "rows": [
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 925
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1136
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 46450
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 150
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 48022
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 148
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33527
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25556
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 35059
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25762
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34997
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1068
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 51186
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52228
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 975
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 960
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 51222
+     },
+     {
+      "seed": 16,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 16,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 16,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 16,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26962
+     },
+     {
+      "seed": 16,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31146
+     },
+     {
+      "seed": 16,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1026
+     },
+     {
+      "seed": 16,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1013
+     },
+     {
+      "seed": 16,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 16,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 93339.88235294117,
+    "efficiency": 0.19445741176470577,
+    "rows": [
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 925
+     },
+     {
+      "seed": 16,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1136
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1440204
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 150
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 1351766
+     },
+     {
+      "seed": 16,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 148
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33527
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25556
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 35059
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25762
+     },
+     {
+      "seed": 16,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34997
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1068
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 52801
+     },
+     {
+      "seed": 16,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 53891
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 975
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 960
+     },
+     {
+      "seed": 16,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 52885
+     },
+     {
+      "seed": 16,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 16,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 16,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 16,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26962
+     },
+     {
+      "seed": 16,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31146
+     },
+     {
+      "seed": 16,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1026
+     },
+     {
+      "seed": 16,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1013
+     },
+     {
+      "seed": 16,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 17,
+   "static": {
+    "seed": 17,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14434.588235294117,
+    "efficiency": 0.7374644705882353,
+    "rows": [
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1054
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1036
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 45253
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 64332
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31966
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26385
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 40161
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26946
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32613
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1055
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 51986
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 50764
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 965
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 990
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 54072
+     },
+     {
+      "seed": 17,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 17,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 17,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 17,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26019
+     },
+     {
+      "seed": 17,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31227
+     },
+     {
+      "seed": 17,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1046
+     },
+     {
+      "seed": 17,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1017
+     },
+     {
+      "seed": 17,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 17,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 90568.9705882353,
+    "efficiency": 0.21662470588235283,
+    "rows": [
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 113
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1054
+     },
+     {
+      "seed": 17,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1036
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1036991
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 145
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 1656222
+     },
+     {
+      "seed": 17,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31966
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26385
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 40161
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26946
+     },
+     {
+      "seed": 17,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32613
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1055
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 53601
+     },
+     {
+      "seed": 17,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 52427
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 965
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 990
+     },
+     {
+      "seed": 17,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 55735
+     },
+     {
+      "seed": 17,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 17,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 17,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 17,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26019
+     },
+     {
+      "seed": 17,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31227
+     },
+     {
+      "seed": 17,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1046
+     },
+     {
+      "seed": 17,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1017
+     },
+     {
+      "seed": 17,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 18,
+   "static": {
+    "seed": 18,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14613.0,
+    "efficiency": 0.7360371764705882,
+    "rows": [
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1026
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1033
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 142
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 47829
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 153
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 66867
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32927
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26067
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 40226
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25891
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31809
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1025
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50100
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 50288
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 995
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1094
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 53004
+     },
+     {
+      "seed": 18,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 18,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25662
+     },
+     {
+      "seed": 18,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 36969
+     },
+     {
+      "seed": 18,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1045
+     },
+     {
+      "seed": 18,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1092
+     },
+     {
+      "seed": 18,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 18,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 61213.55882352941,
+    "efficiency": 0.451468,
+    "rows": [
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1026
+     },
+     {
+      "seed": 18,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1033
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 142
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1240575
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 153
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 441117
+     },
+     {
+      "seed": 18,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32927
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26067
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 40226
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25891
+     },
+     {
+      "seed": 18,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31809
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1025
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 64161
+     },
+     {
+      "seed": 18,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 51987
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 995
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1094
+     },
+     {
+      "seed": 18,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54667
+     },
+     {
+      "seed": 18,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 18,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 18,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25662
+     },
+     {
+      "seed": 18,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 36969
+     },
+     {
+      "seed": 18,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1045
+     },
+     {
+      "seed": 18,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1092
+     },
+     {
+      "seed": 18,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 19,
+   "static": {
+    "seed": 19,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14677.588235294117,
+    "efficiency": 0.7355204705882352,
+    "rows": [
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 119
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 938
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1036
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 43367
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 68639
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 154
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31762
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25590
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 39760
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25590
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32920
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1038
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 49868
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 54414
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1075
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 972
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 54540
+     },
+     {
+      "seed": 19,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 19,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 19,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 19,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 29837
+     },
+     {
+      "seed": 19,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33652
+     },
+     {
+      "seed": 19,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1128
+     },
+     {
+      "seed": 19,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1021
+     },
+     {
+      "seed": 19,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 19,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 74130.82352941176,
+    "efficiency": 0.3481298823529412,
+    "rows": [
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 119
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 938
+     },
+     {
+      "seed": 19,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1036
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1397215
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 731170
+     },
+     {
+      "seed": 19,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 154
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31762
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25590
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 39760
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25590
+     },
+     {
+      "seed": 19,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32920
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1038
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 51483
+     },
+     {
+      "seed": 19,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 56167
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1075
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 972
+     },
+     {
+      "seed": 19,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 56203
+     },
+     {
+      "seed": 19,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 19,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 19,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 19,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 29837
+     },
+     {
+      "seed": 19,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33652
+     },
+     {
+      "seed": 19,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1128
+     },
+     {
+      "seed": 19,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1021
+     },
+     {
+      "seed": 19,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 20,
+   "static": {
+    "seed": 20,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14089.264705882353,
+    "efficiency": 0.7402270588235293,
+    "rows": [
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 988
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1031
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 162
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 45048
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 153
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 57782
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33471
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25819
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36769
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26826
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 30948
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 964
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50216
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 49654
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1066
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1063
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 54716
+     },
+     {
+      "seed": 20,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 20,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 20,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 20,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26352
+     },
+     {
+      "seed": 20,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32359
+     },
+     {
+      "seed": 20,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1046
+     },
+     {
+      "seed": 20,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1002
+     },
+     {
+      "seed": 20,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 20,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 85699.35294117648,
+    "efficiency": 0.2555816470588236,
+    "rows": [
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 988
+     },
+     {
+      "seed": 20,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1031
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 162
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1561476
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 153
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 969426
+     },
+     {
+      "seed": 20,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33471
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25819
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36769
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26826
+     },
+     {
+      "seed": 20,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 30948
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 964
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 53333
+     },
+     {
+      "seed": 20,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 51389
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1066
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1063
+     },
+     {
+      "seed": 20,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 56535
+     },
+     {
+      "seed": 20,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 20,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 20,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 20,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26352
+     },
+     {
+      "seed": 20,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32359
+     },
+     {
+      "seed": 20,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1046
+     },
+     {
+      "seed": 20,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1002
+     },
+     {
+      "seed": 20,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 21,
+   "static": {
+    "seed": 21,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14187.764705882353,
+    "efficiency": 0.7394390588235293,
+    "rows": [
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1021
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1023
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 143
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 53183
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 54422
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32086
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25492
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36808
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26136
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34325
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1112
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 49492
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52645
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1068
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1173
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 50386
+     },
+     {
+      "seed": 21,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 21,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 21,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 21,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25592
+     },
+     {
+      "seed": 21,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32487
+     },
+     {
+      "seed": 21,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1027
+     },
+     {
+      "seed": 21,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1010
+     },
+     {
+      "seed": 21,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 21,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 70001.79411764706,
+    "efficiency": 0.38116211764705876,
+    "rows": [
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1021
+     },
+     {
+      "seed": 21,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1023
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 143
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1621341
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 375756
+     },
+     {
+      "seed": 21,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32086
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25492
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 36808
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26136
+     },
+     {
+      "seed": 21,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34325
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1112
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 54345
+     },
+     {
+      "seed": 21,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54314
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1068
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1173
+     },
+     {
+      "seed": 21,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 52049
+     },
+     {
+      "seed": 21,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 21,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 21,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 21,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 25592
+     },
+     {
+      "seed": 21,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 32487
+     },
+     {
+      "seed": 21,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1027
+     },
+     {
+      "seed": 21,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1010
+     },
+     {
+      "seed": 21,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     }
+    ]
+   }
+  },
+  {
+   "seed": 22,
+   "static": {
+    "seed": 22,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 15995.176470588236,
+    "efficiency": 0.7249797647058823,
+    "rows": [
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1006
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 987
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 53477
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 51537
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34943
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26421
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 81043
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25720
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 44509
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 929
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50128
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52572
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1163
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1009
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 54084
+     },
+     {
+      "seed": 22,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 22,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26389
+     },
+     {
+      "seed": 22,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 34071
+     },
+     {
+      "seed": 22,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1035
+     },
+     {
+      "seed": 22,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 921
+     },
+     {
+      "seed": 22,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 22,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 79514.0294117647,
+    "efficiency": 0.30506423529411764,
+    "rows": [
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1006
+     },
+     {
+      "seed": 22,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 987
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 141
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1040461
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 149
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 1219157
+     },
+     {
+      "seed": 22,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 34943
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26421
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 81043
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25720
+     },
+     {
+      "seed": 22,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 44509
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 929
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 51743
+     },
+     {
+      "seed": 22,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54235
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1163
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1009
+     },
+     {
+      "seed": 22,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 55843
+     },
+     {
+      "seed": 22,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 22,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 22,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26389
+     },
+     {
+      "seed": 22,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 34071
+     },
+     {
+      "seed": 22,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1035
+     },
+     {
+      "seed": 22,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 921
+     },
+     {
+      "seed": 22,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     }
+    ]
+   }
+  },
+  {
+   "seed": 23,
+   "static": {
+    "seed": 23,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 13992.029411764706,
+    "efficiency": 0.7410049411764705,
+    "rows": [
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1138
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 895
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 44765
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 148
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 50677
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32157
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26496
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 37173
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25528
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32873
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1064
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 49876
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 53884
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1049
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1017
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52978
+     },
+     {
+      "seed": 23,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26830
+     },
+     {
+      "seed": 23,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33451
+     },
+     {
+      "seed": 23,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 932
+     },
+     {
+      "seed": 23,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1048
+     },
+     {
+      "seed": 23,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 23,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 85686.0294117647,
+    "efficiency": 0.25568823529411766,
+    "rows": [
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 114
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1138
+     },
+     {
+      "seed": 23,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 895
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1642483
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 148
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 885389
+     },
+     {
+      "seed": 23,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 147
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32157
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 26496
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 37173
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 25528
+     },
+     {
+      "seed": 23,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 32873
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1064
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 51491
+     },
+     {
+      "seed": 23,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 55772
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 112
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 121
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1049
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1017
+     },
+     {
+      "seed": 23,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54641
+     },
+     {
+      "seed": 23,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 23,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26830
+     },
+     {
+      "seed": 23,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 33451
+     },
+     {
+      "seed": 23,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 932
+     },
+     {
+      "seed": 23,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1048
+     },
+     {
+      "seed": 23,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     }
+    ]
+   }
+  },
+  {
+   "seed": 24,
+   "static": {
+    "seed": 24,
+    "arm": "STATIC",
+    "n": 34,
+    "solve": 0.8529411764705882,
+    "ops": 14224.35294117647,
+    "efficiency": 0.7391463529411765,
+    "rows": [
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1076
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1068
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 43026
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 61460
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31990
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25887
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 38621
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26890
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33421
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1030
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": false,
+      "lifted": false,
+      "ops": 50402
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 53148
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1056
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1076
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": false,
+      "lifted": false,
+      "ops": 52150
+     },
+     {
+      "seed": 24,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26337
+     },
+     {
+      "seed": 24,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31002
+     },
+     {
+      "seed": 24,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1097
+     },
+     {
+      "seed": 24,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 994
+     },
+     {
+      "seed": 24,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     }
+    ]
+   },
+   "depth3": {
+    "seed": 24,
+    "arm": "DEPTH3",
+    "n": 34,
+    "solve": 0.9411764705882353,
+    "ops": 63866.26470588235,
+    "efficiency": 0.4302463529411765,
+    "rows": [
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 116
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "F2",
+      "solved": true,
+      "lifted": false,
+      "ops": 117
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1076
+     },
+     {
+      "seed": 24,
+      "phase": "P1_CLEAN_A",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1068
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 144
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_SYSTEMATIC_MISMATCH",
+      "solved": false,
+      "lifted": false,
+      "ops": 1271244
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "D2",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "TRAP_PURE_NOISE",
+      "solved": false,
+      "lifted": false,
+      "ops": 516108
+     },
+     {
+      "seed": 24,
+      "phase": "P2_TRAPS",
+      "family": "D1",
+      "solved": true,
+      "lifted": false,
+      "ops": 146
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 31990
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_UNIF",
+      "solved": true,
+      "lifted": false,
+      "ops": 25887
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_ZEROS",
+      "solved": true,
+      "lifted": false,
+      "ops": 38621
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "NOISY_MULT_GAUSS",
+      "solved": true,
+      "lifted": false,
+      "ops": 26890
+     },
+     {
+      "seed": 24,
+      "phase": "P3_NOISY",
+      "family": "UNSEEN_COEFF_NOISY",
+      "solved": true,
+      "lifted": false,
+      "ops": 33421
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "B2",
+      "solved": true,
+      "lifted": false,
+      "ops": 137
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1030
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "BN7",
+      "solved": true,
+      "lifted": true,
+      "ops": 52017
+     },
+     {
+      "seed": 24,
+      "phase": "P4_SHIFT_B",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 54811
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "B1",
+      "solved": true,
+      "lifted": false,
+      "ops": 140
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "G1",
+      "solved": true,
+      "lifted": false,
+      "ops": 118
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BG1",
+      "solved": true,
+      "lifted": false,
+      "ops": 1056
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 1076
+     },
+     {
+      "seed": 24,
+      "phase": "P5_SIMULTANEOUS",
+      "family": "BN10",
+      "solved": true,
+      "lifted": true,
+      "ops": 53831
+     },
+     {
+      "seed": 24,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P6_GRADUAL",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     },
+     {
+      "seed": 24,
+      "phase": "P7_SURPRISE",
+      "family": "SPARSE_OUTLIER_MULT",
+      "solved": true,
+      "lifted": false,
+      "ops": 26337
+     },
+     {
+      "seed": 24,
+      "phase": "P7_SURPRISE",
+      "family": "UNSEEN_COEFF_OUTLIER",
+      "solved": true,
+      "lifted": false,
+      "ops": 31002
+     },
+     {
+      "seed": 24,
+      "phase": "P8_RETURN",
+      "family": "N12",
+      "solved": true,
+      "lifted": false,
+      "ops": 1097
+     },
+     {
+      "seed": 24,
+      "phase": "P8_RETURN",
+      "family": "N8",
+      "solved": true,
+      "lifted": false,
+      "ops": 994
+     },
+     {
+      "seed": 24,
+      "phase": "P8_RETURN",
+      "family": "F1",
+      "solved": true,
+      "lifted": false,
+      "ops": 115
+     }
+    ]
+   }
+  }
+ ]
+}

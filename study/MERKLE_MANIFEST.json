@@ -1,0 +1,107 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-14T01:59:18Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_RESID6_DEPTH3_2026-12-14",
+ "file_count": 19,
+ "merkle_root": "f02d5b797fc0c09076ec5a8f933ff1ceb83f5671388e7b9385a2e813eccafc08",
+ "key_disclosure": "Internal FIRME AI CORPORATION Ed25519 key. NOT an external CA signature and NOT a statement of scientific truth.",
+ "files": [
+  {
+   "path": "RESID6_PREREGISTRATION.json",
+   "bytes": 2233,
+   "sha256": "d7fe96c223ac18dec5732d5e55a9c1f220e0cae0faad9b6b9448814e526e817a"
+  },
+  {
+   "path": "RESID6_RAW_RESULTS.json",
+   "bytes": 171560,
+   "sha256": "832697fadd4f531ecc175f472088950111896ec4168949bf666b65fd4f1f2cea"
+  },
+  {
+   "path": "RESID6_RESEARCH_REPORT.md",
+   "bytes": 6501,
+   "sha256": "70ca8f66f549fd14327317cdd90985b9569036bdd030896959ce7b4b9826124c"
+  },
+  {
+   "path": "RESID6_STATISTICS.json",
+   "bytes": 2291,
+   "sha256": "9f739d2bbb89121a5f2f3833f9b2fc592f2b73616de6067519cd5d4d4b416bda"
+  },
+  {
+   "path": "reproduce_resid6/README.md",
+   "bytes": 646,
+   "sha256": "30cb6e7b5dbb229de6f0a263117acd7619751ccb67447e52b478988487db5db2"
+  },
+  {
+   "path": "reproduce_resid6/RESID6_PREREGISTRATION.json",
+   "bytes": 2233,
+   "sha256": "d7fe96c223ac18dec5732d5e55a9c1f220e0cae0faad9b6b9448814e526e817a"
+  },
+  {
+   "path": "reproduce_resid6/cain/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid2/__init__.py",
+   "bytes": 544,
+   "sha256": "e8b0d2cbbedef67e420bbc91e93e21aff038a28bae66ccd3a6d03d24591fab0d"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid2/core.py",
+   "bytes": 14370,
+   "sha256": "3e44fc40848dbb19c215bbbc70f2aff465f159b80cd233006ac7e75746277c2d"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid2/noise_residual.py",
+   "bytes": 32502,
+   "sha256": "4e183c109ece511311ef32830c103dc8fbb4f3628c54f16aaf501f997b223974"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid2/regime_intelligence.py",
+   "bytes": 43020,
+   "sha256": "77477184e80b603c4fd2b8dd890784a596f7cb768b3353226739dd2a7a554a07"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid3/__init__.py",
+   "bytes": 78,
+   "sha256": "4084e0b97b41a5a3231fe04934da2dc2c65d8f6cf857d779457fbe9fc298902d"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid3/static_gap.py",
+   "bytes": 5689,
+   "sha256": "bfe58eb380cd38b82ee3d37ee78f18afc28346725a78e8dd26dac1debb85e0f3"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid6/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "reproduce_resid6/cain/resid6/depth3.py",
+   "bytes": 4261,
+   "sha256": "c3ce247cc209947dfee7bf0f28f084c91a56059c4135a46344582913ad054190"
+  },
+  {
+   "path": "reproduce_resid6/reproduce_resid6.py",
+   "bytes": 1692,
+   "sha256": "2d6bfec5fbd1d52829a3ae0e7b12b88e437430fb22397e96f21111453ef17e63"
+  },
+  {
+   "path": "run_resid6.py",
+   "bytes": 3629,
+   "sha256": "362602436c0e3bc331847764c77dafb5ab71f826dad1d5a9ad3bdaf77017be32"
+  },
+  {
+   "path": "seal_resid6.py",
+   "bytes": 3732,
+   "sha256": "afffea1c23f9061cd668b04b1badb906af511b0530785b65946a1eccdd587bcf"
+  },
+  {
+   "path": "verify_resid6_offline.py",
+   "bytes": 5433,
+   "sha256": "119a415a98504d499e1073f4e05ddda5814bbc59649e0c8f66ebb356d5cbfbf8"
+  }
+ ]
+}

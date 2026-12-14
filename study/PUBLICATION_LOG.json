@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.publication_log.v1",
+ "generated_at": "2026-12-14T01:59:18Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "directory": "CAIN42_RSI_RESID6_DEPTH3_2026-12-14",
+ "sealed_files": 19,
+ "merkle_root": "f02d5b797fc0c09076ec5a8f933ff1ceb83f5671388e7b9385a2e813eccafc08",
+ "signature_verified_locally": true,
+ "prereg_payload_sha256": "d7fe96c223ac18dec5732d5e55a9c1f220e0cae0faad9b6b9448814e526e817a",
+ "rfc3161": {
+  "obtained": false,
+  "note": "no external timestamp requested for this study; the prereg file hash is recorded, but external ordering is not proven"
+ },
+ "external_replications": 0,
+ "external_review": "NOT OBTAINED",
+ "verdict": "H1_PASS_H2_PASS_H3_FAIL_H4_PASS",
+ "note": "Static solve ceiling broken: +0.0882 (+3 tasks), exact sign test p=3.05e-05, at 5.27x ops. Efficiency FAIL (-0.4031). Capability-only; no AGI/RSI upgrade."
+}

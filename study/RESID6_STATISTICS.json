@@ -1,0 +1,128 @@
+{
+ "schema": "cain42.resid6.statistics.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "d7fe96c223ac18dec5732d5e55a9c1f220e0cae0faad9b6b9448814e526e817a",
+ "seeds": [
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "n": 16,
+ "STATIC": {
+  "solve": 0.8529411764705882,
+  "ops": 14388.126838235294,
+  "efficiency": 0.7378361617647058
+ },
+ "DEPTH3": {
+  "solve": 0.9411764705882353,
+  "ops": 75802.89154411765,
+  "efficiency": 0.3347533382352941
+ },
+ "delta_solve": 0.08823529411764708,
+ "delta_solve_min": 0.08823529411764708,
+ "delta_solve_max": 0.08823529411764708,
+ "sign_test_p": 3.0517578125e-05,
+ "ops_ratio": 5.268433646461716,
+ "delta_efficiency": -0.40308282352941177,
+ "per_phase": {
+  "P1_CLEAN_A": {
+   "static": {
+    "solve": 1.0
+   },
+   "depth3": {
+    "solve": 1.0
+   }
+  },
+  "P2_TRAPS": {
+   "static": {
+    "solve": 0.6
+   },
+   "depth3": {
+    "solve": 0.6
+   }
+  },
+  "P3_NOISY": {
+   "static": {
+    "solve": 1.0
+   },
+   "depth3": {
+    "solve": 1.0
+   }
+  },
+  "P4_SHIFT_B": {
+   "static": {
+    "solve": 0.6
+   },
+   "depth3": {
+    "solve": 1.0
+   }
+  },
+  "P5_SIMULTANEOUS": {
+   "static": {
+    "solve": 0.8333333333333334
+   },
+   "depth3": {
+    "solve": 1.0
+   }
+  },
+  "P6_GRADUAL": {
+   "static": {
+    "solve": 1.0
+   },
+   "depth3": {
+    "solve": 1.0
+   }
+  },
+  "P7_SURPRISE": {
+   "static": {
+    "solve": 1.0
+   },
+   "depth3": {
+    "solve": 1.0
+   }
+  },
+  "P8_RETURN": {
+   "static": {
+    "solve": 1.0
+   },
+   "depth3": {
+    "solve": 1.0
+   }
+  }
+ },
+ "phase_gains": {
+  "P1_CLEAN_A": 0.0,
+  "P2_TRAPS": 0.0,
+  "P3_NOISY": 0.0,
+  "P4_SHIFT_B": 0.4,
+  "P5_SIMULTANEOUS": 0.16666666666666663,
+  "P6_GRADUAL": 0.0,
+  "P7_SURPRISE": 0.0,
+  "P8_RETURN": 0.0
+ },
+ "gates": {
+  "H1_capability": true,
+  "H2_cost": true,
+  "H3_efficiency": false,
+  "H4_specificity": true
+ },
+ "compute_charged_ops": 1443056,
+ "wall_seconds": 47.63445687294006,
+ "external_replications": 0,
+ "model_calls": 0,
+ "verdict": "H1_capability:PASS|H2_cost:PASS|H3_efficiency:FAIL|H4_specificity:PASS",
+ "prereg_erratum": "prereg text says 42-step; actual stream is 34 steps (5+5+5+5+6+3+2+3). No hypothesis, seed, threshold, endpoint, or gate changed."
+}
