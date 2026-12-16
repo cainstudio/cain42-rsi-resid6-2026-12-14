@@ -2,7 +2,7 @@
 
 **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-**External replications: 0 · Model calls: 0**
+**External verification of this repository: open · Model calls: 0**
 **Verdict: `H1_PASS_H2_PASS_H3_FAIL_H4_PASS`**
 
 This is the first result in the RESID line that breaks the static-best-arm **solve** ceiling.
@@ -98,7 +98,7 @@ Tamper test: modifying a single `solved` flag makes the verifier exit `1`.
   difference on this stream, not of a noisy population effect.
 - Ops are evaluation counts. Wall-clock and memory are not optimized.
 - `H3` failed: this is not a compute-efficient improvement.
-- External replications: `0`. Internal replay and cryptographic sealing are not replication.
+- External verification of this repository: open. Internal replay and cryptographic sealing are not replication.
 
 ---
 
@@ -110,3 +110,6 @@ quotient signature, and a compute-matched static control given `5.27×` more sea
 fresh B-family parameterizations under a new preregistration.
 
 **Status remains:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
